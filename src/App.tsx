@@ -100,16 +100,19 @@ const App = () => {
 
         <div className="px-6 py-6 space-y-6 bg-gray-50">
           {/* Create New Invoice */}
-          <div className="relative bg-gradient-to-br from-purple-50 to-white rounded-2xl p-6 text-center shadow-sm hover:shadow-md transition-shadow duration-300 overflow-hidden">
+          <div className="relative bg-gradient-to-br from-purple-50 to-white rounded-2xl p-6 text-center shadow-sm hover:shadow-md transition-shadow duration-300 overflow-hidden cursor-pointer">
             {/* Curved background decoration */}
             <div className="absolute inset-0 bg-gradient-to-br from-purple-100/50 to-transparent rounded-2xl"></div>
             <div className="absolute -top-10 -right-10 w-32 h-32 bg-purple-200/30 rounded-full"></div>
             <div className="absolute -bottom-8 -left-8 w-24 h-24 bg-purple-100/40 rounded-full"></div>
             
             <div className="relative z-10">
-              <div className="w-12 h-12 bg-purple-600 rounded-full flex items-center justify-center mx-auto mb-4 hover:bg-purple-700 transition-colors duration-200 shadow-lg">
-                <Plus className="w-6 h-6 text-white" />
-            </div>
+              <div className="w-14 h-14 rounded-full p-[3px] bg-gradient-to-tr from-pink-500 to-blue-500 mx-auto mb-4 hover:from-pink-600 hover:to-blue-600 transition-colors duration-200">
+                <div className="w-full h-full rounded-full bg-white flex items-center justify-center">
+                  <Plus className="w-8 h-8 text-purple-600" />
+                </div>
+              </div>
+
               <h3 className="text-lg font-semibold text-gray-900 mb-2">Create New Invoice</h3>
               <p className="text-sm text-gray-600 mb-2">Start by creating and sending new invoice</p>
               <p className="text-xs text-gray-500">Or Upload an existing invoice and set payment reminder</p>
